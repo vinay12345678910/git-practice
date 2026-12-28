@@ -1,1 +1,2 @@
-print("AI Model Ready")
+print("hi from ai")
+
