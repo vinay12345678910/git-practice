@@ -1,1 +1,2 @@
-My Git Practice Project
+My Git Practice Project.
+Learning Git Branching
